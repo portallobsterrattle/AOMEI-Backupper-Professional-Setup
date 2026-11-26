@@ -1,0 +1,24 @@
+{
+  "repo": "aomei-backupper-professional-setup",
+  "product": "AOMEI Backupper Professional Setup",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-part1",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "system-tools",
+  "topics": [
+    "aomei-backupper",
+    "data-backup",
+    "system-image",
+    "disaster-recovery",
+    "file-backup",
+    "how-to-install-aomei-backupper",
+    "how-to-setup-aomei-backupper",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "AOMEI Backupper Professional Setup"
+}
